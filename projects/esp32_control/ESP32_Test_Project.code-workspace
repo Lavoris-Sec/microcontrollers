@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../Visual Studio Code/ESP32_Test_Project"
+		},
+		{
+			"name": "ik_test",
+			"path": "C:/Users/Lenovo/Documents/PlatformIO/Projects/ik_test"
+		},
+		{
+			"name": "Arduino",
+			"path": "../Microcontrl/Arduino"
+		}
+	],
+	"settings": {}
+}
